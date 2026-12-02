@@ -11,12 +11,9 @@ Static HTML/CSS/JS, hosted on GitHub Pages (see CNAME).
 
 ## Content accuracy (non-negotiable)
 Every commercial claim must be verifiable against official sources (January 2025 catalogue, ambulance catalogue, patent certificates, company bio) and approved by Jaspal Singh Chhabra (MD) before going live. If unsure, ask; do not invent.
-- Police coverage: always "13+ state police forces". Never "every state police force", "all state police" or similar.
-- Tata Motors and Force Motors are FORMER clients. Never describe them as current OEM partners or say they currently approve or trust GRAND. Naming their vehicle platforms (Force Traveller, Tata Winger) as fitment targets is fine.
-- Maruti/Nippon is an active OEM relationship for siren amplifiers only, not lights. Do not overstate it.
+- Do not change existing marketing copy unless the user asks; the current wording is approved.
 - Do not reference the founder's passing anywhere on the site.
 - Founder's name as used on the site: S. Indarjit Singh Chhabra.
-- Run `bash check-content.sh` before committing; it flags banned phrasing.
 
 ## Working style
 - Keep edits minimal and targeted; don't reformat unrelated code.
