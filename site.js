@@ -84,3 +84,12 @@ document.addEventListener("DOMContentLoaded", function () {
   window.addEventListener("resize", updateHeaderOffset);
   window.addEventListener("load", updateHeaderOffset);
 });
+
+/* Analytics: record clicks on WhatsApp, phone and email links as GA4 events. */
+document.addEventListener("click", function (e) {
+  var a = e.target.closest && e.target.closest("a[href]");
+  if (!a || typeof gtag !== "function") return;
+  var href = a.getAttribute("href") || "";
+  var type = /wa\.me|whatsapp/i.test(href) ? "whatsapp" : /^tel:/i.test(href) ? "phone" : /^mailto:/i.test(href) ? "email" : null;
+  if (type) gtag("event", "contact_click", { method: type, link_url: href, page_path: location.pathname });
+});
