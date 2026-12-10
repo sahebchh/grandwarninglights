@@ -1033,6 +1033,7 @@ document.getElementById('contactForm').addEventListener('submit', function(e) {
   .then(function(res) { return res.json(); })
   .then(function(json) {
     if (json.success) {
+      if (typeof gtag === 'function') gtag('event', 'generate_lead', { form: 'contact', enquiry_type: data.type || '' });
       msg.style.cssText = 'display:block; margin-top:12px; padding:12px 16px; border-radius:6px; font-size:14px; font-weight:600; background:#D1FAE5; color:#065F46; border:1px solid #6EE7B7;';
       msg.textContent = 'Thank you! Your enquiry has been received. We will get back to you shortly.';
       document.getElementById('contactForm').reset();
